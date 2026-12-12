@@ -1,0 +1,3 @@
+cargo:rustc-env=LARP_SHADER_SOURCES=a9752342b310148a5c15cac6d0d5ec1acdb339d9298a251fc26f125becec4ee9
+cargo:rustc-env=LARP_SHADER_SOURCE_FILES=38
+cargo:warning=larp-shader: translation-manifest.txt is not for these sources; the shader cache keys on the sources (run the check tool, larp-gpu shader_manifest, before a release)

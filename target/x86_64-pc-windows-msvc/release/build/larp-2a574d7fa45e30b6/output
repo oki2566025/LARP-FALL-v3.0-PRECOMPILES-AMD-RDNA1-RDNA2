@@ -1,0 +1,8 @@
+cargo:rerun-if-changed=build.rs
+cargo:rustc-link-arg-bins=/EXPORT:D3D12SDKVersion,DATA
+cargo:rustc-link-arg-bins=/EXPORT:D3D12SDKPath,DATA
+cargo:rerun-if-changed=../../.git/HEAD
+cargo:rerun-if-env-changed=LARP_RELEASE_VERSION
+cargo:rerun-if-changed=C:\Users\OKI\Downloads\Larp-Fall-main\apps\larp\..\..\shaders
+cargo:rerun-if-changed=C:\Users\OKI\Downloads\Larp-Fall-main\apps\larp\..\..\target\shader-replace
+cargo:rerun-if-env-changed=DXC
