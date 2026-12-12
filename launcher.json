@@ -1,0 +1,63 @@
+{
+    "version":  "3.5.0",
+    "gameDir":  "",
+    "preset":  "",
+    "console":  "auto",
+    "displayMode":  "fullscreen",
+    "intro":  false,
+    "frameGen":  true,
+    "meshEmu":  "auto",
+    "giStrength":  "reflect",
+    "streamBudget":  "auto",
+    "frameRate":  "30",
+    "dred":  false,
+    "hdr":  false,
+    "mfgUnlocker":  false,
+    "gpu":  {
+                "Source":  "d3d12",
+                "Adapters":  [
+                                 {
+                                     "Index":  0,
+                                     "Name":  "AMD Radeon RX 5700 XT",
+                                     "VendorId":  4098,
+                                     "DeviceId":  29471,
+                                     "VramMB":  8152,
+                                     "SharedMB":  7649,
+                                     "Software":  false,
+                                     "D3D12":  true,
+                                     "FeatureLevel":  "12_1",
+                                     "MeshShaderTier":  0,
+                                     "Barycentrics":  0,
+                                     "RaytracingTier":  0,
+                                     "ShaderModel":  104,
+                                     "WaveLaneMin":  32,
+                                     "WaveLaneMax":  64,
+                                     "Error":  "",
+                                     "Measured":  true
+                                 },
+                                 {
+                                     "Index":  1,
+                                     "Name":  "Microsoft Basic Render Driver",
+                                     "VendorId":  5140,
+                                     "DeviceId":  140,
+                                     "VramMB":  0,
+                                     "SharedMB":  7649,
+                                     "Software":  true,
+                                     "D3D12":  false,
+                                     "FeatureLevel":  "",
+                                     "MeshShaderTier":  -1,
+                                     "Barycentrics":  -1,
+                                     "RaytracingTier":  -1,
+                                     "ShaderModel":  -1,
+                                     "WaveLaneMin":  -1,
+                                     "WaveLaneMax":  -1,
+                                     "Error":  "",
+                                     "Measured":  false
+                                 }
+                             ],
+                "Driver":  "32.0.21045.29003",
+                "RamGB":  15,
+                "Threads":  16,
+                "When":  "2026-12-12T17:55:45"
+            }
+}
