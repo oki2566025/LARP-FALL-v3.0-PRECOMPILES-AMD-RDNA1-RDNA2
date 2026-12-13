@@ -211,12 +211,12 @@ Captures communiquées pour la configuration AMD RX 5700 XT en 1920 × 1080.
 
 | Scène | Capture |
 |---|---|
-| Aéroport de Vice City | Voir la capture |
-| Palmiers et circulation | Voir la capture |
-| Test de charge à 9 285 draws | Voir la capture |
-| Intérieur et taxi | Voir la capture |
-| Géométrie des arbres | Voir la capture |
-| Rue et éclairage HDR | Voir la capture |
+| Aéroport de Vice City | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_01_airport_arrivals_1080p.png) |
+| Palmiers et circulation | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_02_airport_palms_traffic_1080p.png) |
+| Test de charge à 9 285 draws | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_03_burnout_smoke_9285draws_1080p.png) |
+| Intérieur et taxi | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_04_closeup_interior_taxi_1080p.png) |
+| Géométrie des arbres | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_05_zero_exploded_trees_1080p.png) |
+| Rue et éclairage HDR | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_06_vice_city_street_1080p.png) |
 
 ---
 
