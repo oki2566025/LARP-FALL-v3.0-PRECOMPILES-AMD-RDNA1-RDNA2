@@ -207,9 +207,9 @@ Vous devez impérativement télécharger cette archive et installer son contenu 
 
 ## 🖼️ GALERIE — CAPTURES DE RÉFÉRENCE
 
-Captures d'écran de présentation : **non disponibles pour le moment**.
-
-Je souhaite réaliser et ajouter prochainement des captures d'écran afin de présenter le rendu du projet sur une configuration AMD RX 5700 XT en 1920 × 1080.
+<img src="https://image.noelshack.com/fichiers/2026/50/7/1797191444-2026-12-13-16h07-19.jpg">
+<img src="https://image.noelshack.com/fichiers/2026/50/7/1797191817-2026-12-13-20h53-19.jpg">
+<img src="https://image.noelshack.com/fichiers/2026/50/7/1797191823-2026-12-13-20h54-44.jpg">
 
 ---
 
