@@ -207,16 +207,9 @@ Vous devez impérativement télécharger cette archive et installer son contenu 
 
 ## 🖼️ GALERIE — CAPTURES DE RÉFÉRENCE
 
-Captures communiquées pour la configuration AMD RX 5700 XT en 1920 × 1080.
+Captures d'écran de présentation : **non disponibles pour le moment**.
 
-| Scène | Capture |
-|---|---|
-| Aéroport de Vice City | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_01_airport_arrivals_1080p.png) |
-| Palmiers et circulation | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_02_airport_palms_traffic_1080p.png) |
-| Test de charge à 9 285 draws | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_03_burnout_smoke_9285draws_1080p.png) |
-| Intérieur et taxi | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_04_closeup_interior_taxi_1080p.png) |
-| Géométrie des arbres | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_05_zero_exploded_trees_1080p.png) |
-| Rue et éclairage HDR | [📸 Voir la capture](https://github.com/Fall3D2/Larp-Fall/blob/main/docs/screenshots/v3_06_vice_city_street_1080p.png) |
+Je souhaite réaliser et ajouter prochainement des captures d'écran afin de présenter le rendu du projet sur une configuration AMD RX 5700 XT en 1920 × 1080.
 
 ---
 
