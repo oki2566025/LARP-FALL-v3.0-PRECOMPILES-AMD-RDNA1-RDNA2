@@ -1,0 +1,20 @@
+﻿{
+    "session":  "20261212-175602-589-5540",
+    "started":  "2026-12-12T17:56:02.5895677+01:00",
+    "launcher":  "C:\\Users\\OKI\\Downloads\\Larp-Fall-main\\bin\\launch.ps1",
+    "game":  "C:\\Grand Theft Auto VI\\game\\game_scarlett_master.exe",
+    "requestedSeriesS":  true,
+    "dred":  false,
+    "frameRate":  "30",
+    "streamBudget":  "3000",
+    "binaries":  [
+                     {
+                         "path":  "C:\\Users\\OKI\\Downloads\\Larp-Fall-main\\bin\\larp.exe",
+                         "sha256":  "AACE4C8584EB05E55C9749E6DB962A827C35DFB995499A1BEDA0CFCF6566B62C"
+                     },
+                     {
+                         "path":  "C:\\Users\\OKI\\Downloads\\Larp-Fall-main\\bin\\d3d12.dll",
+                         "sha256":  "EE23045172D327FFB9391718947B91608B529FFA70B15FE7E76BB761D573A281"
+                     }
+                 ]
+}
