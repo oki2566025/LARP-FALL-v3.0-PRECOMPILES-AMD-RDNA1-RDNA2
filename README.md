@@ -205,14 +205,6 @@ Vous devez impérativement télécharger cette archive et installer son contenu 
 
 ---
 
-## 🖼️ GALERIE — CAPTURES DE RÉFÉRENCE
-
-<img src="https://image.noelshack.com/fichiers/2026/50/7/1797191444-2026-12-13-16h07-19.jpg">
-<img src="https://image.noelshack.com/fichiers/2026/50/7/1797191817-2026-12-13-20h53-19.jpg">
-<img src="https://image.noelshack.com/fichiers/2026/50/7/1797191823-2026-12-13-20h54-44.jpg">
-
----
-
 ## ⚖️ INFORMATIONS LÉGALES
 
 Ce dépôt ne contient pas les fichiers propriétaires ni les ressources originales d'un jeu.
